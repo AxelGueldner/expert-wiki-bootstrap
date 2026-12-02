@@ -1,0 +1,3 @@
+[submodule "external/okf"]
+	path = external/okf
+	url = https://github.com/open-knowledge-format/open-knowledge-format.git
