@@ -71,6 +71,14 @@ Farben werden **direkt und konkret** in `design-rules.md` dokumentiert (Hex/RGB/
 
 Modulspezifikationen im BaseFramework (externes Repo, siehe [`../base-framework/`](../base-framework/)) gelten als Baseline — reine Spezifikation von Aufbau, Funktion, Interaktionsmodell und Datenbedarf, **ohne zugehörige Figma-Datei**. Eine gleichnamige Modulspezifikation in `design-wiki/komponenten/` (projektweit) überschreibt die BaseFramework-Variante für dieses Projekt vollständig; eine gleichnamige Spezifikation in `<marke>/komponenten/` überschreibt wiederum die projektweite Variante (und damit auch das BaseFramework) für diese eine Marke. Kein Merge, keine Teilüberschreibung auf irgendeiner Stufe — bei Namensgleichheit gewinnt immer die speziellere Ebene. In allen Fällen baut der Design-Agent daraus jedes Mal ein komplett neues, markenspezifisches Modul in Figma — nur der Markenkontext (Farben, Schriften, Icons) kommt aus `design-rules.md` hinzu, Aufbau/Funktion/Interaktion bleiben wie spezifiziert.
 
+## Statusmarkierungen in Spezifikationen
+
+Jede normative Aussage in einer Modulspezifikation trägt einen Status — `[verbindlich]`, `[offen]` oder `[optional]`. Das gilt **auch für Komponenten ohne BaseFramework-Entsprechung**: Eine in der Konzeptphase neu spezifizierte Komponente wird genauso markiert wie eine Baseline. Sonst kann die Umsetzungsebene bei ihr nicht erkennen, was festliegt und was sie selbst entscheiden darf.
+
+Definition und Regeln: [Statusmarkierungen](../base-framework/standards/statusmarkierungen.md).
+
+Die Markierungen regeln **nicht** die Override-Kette (siehe oben) — ein Projekt darf auch eine `[verbindlich]`-Aussage der Baseline ersetzen. Sie regeln, was Umsetzungsebene und externe Quellen von sich aus tun dürfen.
+
 ## Tokens — kein Abbild im Wiki
 
 Farb-/Größen-/Typografie-Tokens werden **nicht** als vollständige Abschrift im Wiki gepflegt — die Figma-Variablen selbst sind die Quelle der Wahrheit. Damit der Design-Agent trotzdem versteht, wofür eine Variable gedacht ist, sollte das **Description-Feld der Figma-Variable** gepflegt sein (nicht eine Wiki-Seite). `design-rules.md` enthält nur die für Markenregeln relevante, konkrete Teilmenge (siehe §Farbregeln) — kein 1:1-Abgleich mit allen Figma-Collections. Ein systematischer Diskrepanz-Abgleich zwischen Figma-Stand und Frontend-Code ist Aufgabe des Frontend Wikis (Token-Export-Workflow), nicht dieses Wikis.
