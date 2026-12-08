@@ -49,7 +49,7 @@ Solange ein UseCase für alle Marken eines Projekts gleichermaßen gilt (z.B. id
 
 ### Ingest — Neues Briefing-Material
 
-1. Quelle sichten unter `../quellen/<marke>/briefs/` (CD-Manual, Strategiedokument, Research).
+1. Quelle sichten unter `../quellen/briefs/` (CD-Manual, Strategiedokument, Research).
 2. Falls noch nicht vorhanden: passende Synthese unter `../quellen/<marke>/syntheses/<quelle>--concept.md` anlegen (siehe [`quellen/AGENTS.md`](../quellen/AGENTS.md)).
 3. Relevante Aussagen aus der Synthese destillieren nach `brand-voice.md` / `market-position.md` / `differentiators.md` der betroffenen Marke — **keine Prosa-Umschreibung von Fakten, wo das Original schon konkret ist** (z.B. Zielgruppen-Alterssegmente wörtlich übernehmen, nicht umschreiben).
 4. Bei neuen Anwendungsfällen: UseCase-Datei anlegen oder bestehende aktualisieren.

@@ -1,8 +1,7 @@
 # Projektweite Quellen — Übersicht
 
-* [briefs/](briefs/) — Originaldokumente ohne Markenbezug (z.B. projektweite Abstimmungsrunden), unveränderlich.
-* [logos/](logos/) — Original-Assets ohne Markenbezug, unveränderlich.
-* [assets/](assets/) — Bilder, Screenshots ohne Markenbezug.
-* [syntheses/](syntheses/) — LLM-destillierte Zusammenfassungen, pro Ziel-Wiki getrennt (`--concept`/`--design`/`--frontend`).
+* [syntheses/](syntheses/) — Erkenntnisse ohne Markenbezug, pro Ziel-Wiki getrennt (`--concept`/`--design`/`--frontend`).
+
+Originaldokumente liegen zentral in [`../briefs/`](../briefs/) — auch die ohne Markenbezug.
 
 *(noch keine Quellen abgelegt)*

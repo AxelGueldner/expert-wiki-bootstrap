@@ -1,8 +1,8 @@
 # Marke Beispiel — Übersicht (Quellen)
 
-* [briefs/](briefs/) — Originaldokumente, unveränderlich.
-* [logos/](logos/) — Original-Assets, unveränderlich.
-* [assets/](assets/) — Bilder, Screenshots.
+* [logos/](logos/) — Original-Assets dieser Marke, unveränderlich.
 * [syntheses/](syntheses/) — LLM-destillierte Zusammenfassungen, pro Ziel-Wiki getrennt (`--concept`/`--design`/`--frontend`).
+
+Originaldokumente liegen nicht hier, sondern zentral in [`../briefs/`](../briefs/).
 
 *(noch keine Quellen abgelegt)*

@@ -9,7 +9,6 @@ Dieses Verzeichnis ist **kein eigenständiges Experten-Wiki** im Sinne eines Age
 - Primär Input für **Concept Wiki** und **Design Wiki** — ein Markenhandbuch trägt typischerweise sowohl Tonalitäts- als auch Farb-/Typografie-relevante Informationen.
 - **Frontend Wiki** bezieht seinen Input meist nicht direkt von hier, sondern aus dem Output von Concept/Design Wiki — eine Frontend-relevante Synthese ist der Ausnahmefall, kein Standardpfad.
 - `briefs/` und `logos/` sind **unveränderlich** — nur lesen, nie inhaltlich bearbeiten. Frontmatter darf ergänzt werden (OKF-Konformität), der Inhalt selbst bleibt Original.
-- `assets/` enthält Bilder/Screenshots, ebenfalls unverändert aus der Quelle übernommen.
 - `syntheses/` wird vom Agenten erstellt und gepflegt — die einzige Ebene hier, die aktiv geschrieben wird.
 
 ## Struktur
@@ -18,15 +17,11 @@ Dieses Verzeichnis ist **kein eigenständiges Experten-Wiki** im Sinne eines Age
 quellen/
 ├── AGENTS.md
 ├── index.md
-├── _projekt/            ← projektweit, markenübergreifend (siehe unten) — gleiche Unterstruktur wie <marke>/
-│   ├── briefs/
-│   ├── logos/
-│   ├── assets/
-│   └── syntheses/
+├── briefs/              ← EINZIGER Abwurfort für Originaldokumente, markenunabhängig — unveränderlich
+├── _projekt/
+│   └── syntheses/        ← Erkenntnisse ohne Markenbezug (siehe unten)
 └── <marke>/
-    ├── briefs/           ← Originaldokumente (CD-Manual etc.) — unveränderlich
-    ├── logos/            ← Original-Assets (SVG etc.) — unveränderlich
-    ├── assets/           ← Bilder, Screenshots
+    ├── logos/            ← Original-Assets (SVG etc.), eindeutig dieser Marke zugehörig — unveränderlich
     └── syntheses/
         ├── <quelle>--concept.md    ← nur Concept-Wiki-relevante Erkenntnisse
         ├── <quelle>--design.md     ← nur Design-Wiki-relevante Erkenntnisse
@@ -35,7 +30,7 @@ quellen/
 
 ## Projektweite Quellen (`_projekt/`)
 
-Nicht jede Rohquelle lässt sich sinnvoll einer einzelnen Marke zuordnen — projektweite Abstimmungsrunden (z.B. ein wiederkehrender Jour Fixe), allgemeine Korrespondenz ohne Markenbezug, oder Frontend-/Code-Dokumentation (z.B. eine SCSS-Architekturübersicht), die für alle Marken gleichermaßen gilt. Solche Quellen gehören nach `quellen/_projekt/`, nicht in eine naheliegende Einzelmarke hineingepresst. `_projekt/` folgt derselben Unveränderlichkeits- und Pflegelogik wie `<marke>/` (`briefs/`/`logos/` unveränderlich, `syntheses/` wird gepflegt) — nur eben ohne Markenbezug. Erst wenn sich beim Sichten zeigt, dass eine vermeintlich projektweite Quelle doch nur eine Marke betrifft, wandert sie (oder ihre Synthese) gezielt dorthin.
+Nicht jede Rohquelle lässt sich sinnvoll einer einzelnen Marke zuordnen — projektweite Abstimmungsrunden (z.B. ein wiederkehrender Jour Fixe), allgemeine Korrespondenz ohne Markenbezug, oder Frontend-/Code-Dokumentation (z.B. eine SCSS-Architekturübersicht), die für alle Marken gleichermaßen gilt. Weil alle Originaldokumente ohnehin zentral in `briefs/` liegen, betrifft diese Unterscheidung nur die **Synthesen**: Erkenntnisse ohne Markenbezug werden nach `_projekt/syntheses/` geschrieben, nicht in eine naheliegende Einzelmarke hineingepresst. Im Zweifel `_projekt/` wählen — eine dort abgelegte Erkenntnis ist für alle sichtbar, eine in der falschen Markenmappe für niemanden. Zeigt sich später, dass sie doch nur eine Marke betrifft, wandert sie gezielt dorthin.
 
 ## Warum pro Ziel-Wiki gesplittet, nicht eine Synthese für alles
 
@@ -45,7 +40,7 @@ Ein Design-Wiki-Agent soll beim Ableiten von `design-rules.md` nicht durch Tonal
 
 | type | Verwendung |
 |---|---|
-| `Quelle` | Ergänzendes Frontmatter auf Original-Briefs (`briefs/`) — Inhalt bleibt unangetastet. |
+| `Quelle` | Ergänzendes Frontmatter auf Original-Briefs (`briefs/`) und Original-Assets (`<marke>/logos/`) — Inhalt bleibt unangetastet. |
 | `Synthese` | Dateien in `syntheses/`. |
 
 Zusätzliches Frontmatter-Feld (Konvention dieses Wikis, kein OKF-Pflichtfeld):
@@ -55,7 +50,7 @@ Zusätzliches Frontmatter-Feld (Konvention dieses Wikis, kein OKF-Pflichtfeld):
 
 ### Ingest — Neue Rohquelle aufnehmen
 
-1. Datei nach `<marke>/briefs/` (oder `logos/`, `assets/`) ablegen, OKF-Frontmatter ergänzen (Original-Inhalt nicht verändern).
+1. Datei liegt in `briefs/` (zentral, markenunabhängig) — OKF-Frontmatter ergänzen, Original-Inhalt nicht verändern. Markenspezifische Original-Assets wie Logos gehören stattdessen nach `<marke>/logos/`.
 2. Relevante Erkenntnisse sichten und auf eine oder mehrere `syntheses/<quelle>--<ziel>.md`-Dateien verteilen — nur dort, wo tatsächlich Inhalt für dieses Ziel-Wiki existiert.
 3. `index.md` dieses Ordners aktualisieren.
 4. Die jeweiligen Ziel-Wikis (Concept/Design) über die neue Synthese informieren bzw. direkt die betroffenen Seiten dort aktualisieren (siehe deren eigene `AGENTS.md`-Workflows).

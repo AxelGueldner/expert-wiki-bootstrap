@@ -100,7 +100,7 @@ Statt einer manuell gepflegten Liste: `requires_human`-Frontmatter-Flag auf Temp
 
 ### Design-Rules aus Briefing ableiten
 
-1. `design-rules.md` der Marke ggf. anlegen/aktualisieren — Werte direkt aus der Synthese `../quellen/<marke>/syntheses/<quelle>--design.md` oder direkt aus Original-CD-Material unter `../quellen/<marke>/briefs/` übernehmen (siehe [`quellen/AGENTS.md`](../quellen/AGENTS.md)).
+1. `design-rules.md` der Marke ggf. anlegen/aktualisieren — Werte direkt aus der Synthese `../quellen/<marke>/syntheses/<quelle>--design.md` oder direkt aus Original-CD-Material unter `../quellen/briefs/` übernehmen (siehe [`quellen/AGENTS.md`](../quellen/AGENTS.md)).
 2. Keine Interpretation von Farbwerten — bei Unsicherheit beim Menschen nachfragen statt zu schätzen.
 
 ### Template aus UseCase ableiten
