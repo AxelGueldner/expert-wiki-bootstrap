@@ -1,5 +1,7 @@
 # Wiki-Template — projektneutrale Startvorlage
 
+> **Diese Datei gehört nicht ins fertige Projekt.** Sie beschreibt die Vorlage, nicht den Auftritt. Beim Bootstrap durch eine Projekt-README ersetzen oder löschen (Workflow §8, Schritt 8).
+
 Dies ist die Instanziierung des in [`/expert-wiki.md`](../expert-wiki.md) beschriebenen Musters. Kopiere diesen Ordner an den Zielort eines neuen Projekts und folge dem Bootstrap-Workflow dort (§7).
 
 ## Enthalten

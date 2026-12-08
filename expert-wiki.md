@@ -132,13 +132,18 @@ Wenn ein Projekt mehrere Marken mit gemeinsamer Codebasis umfasst:
 
 ## 8. Bootstrap-Workflow für ein neues Projekt
 
+> Die Schritte 1–3 sind bewusst in dieser Reihenfolge: **Welche Marken es gibt, steht in den Quellen.** Wer die Markenordner vorher anlegt, rät.
+
 1. `wiki-template/` kopieren an den Zielort des neuen Projekts.
-2. `_marke-beispiel/`-Platzhalterordner in Quellen, Concept Wiki und Design Wiki pro tatsächlicher Marke umbenennen/duplizieren (ein Ordner je Marke, in allen drei Wikis).
-3. Briefing-Material (CD-Manual, Markenstrategie) in `quellen/<marke>/briefs/` ablegen, Synthesen pro Ziel-Wiki erstellen (`quellen/<marke>/syntheses/<quelle>--concept.md`, `--design.md`), und daraus `brand-voice.md`, `market-position.md`, `differentiators.md` sowie `design-rules.md` (konkrete Werte!) befüllen.
-4. UseCases im Concept Wiki erarbeiten (mit dem Auftraggeber/Projektteam, nicht autonom vom Agenten).
-5. BaseFramework einbinden: **zuerst den mitkopierten Platzhalterordner `base-framework/` löschen** (`git submodule add` bricht sonst mit „already exists and is not a valid git repo" ab), dann aus dem Projektwurzelverzeichnis `git submodule add <url-des-base-framework-repos> base-framework` — Sibling zu `concept-wiki/`, `design-wiki/`, `frontend-wiki/`, `quellen/`. Das Submodule fixiert einen **bestimmten Commit**: Das Projekt bleibt auf dem eingebundenen Stand, bis jemand ihn bewusst mit `git submodule update --remote base-framework` nachzieht und den neuen Zeiger committet. Ältere Projekte ziehen also nicht automatisch mit — weder Erweiterungen noch Korrekturen. (Ohne Submodule-Mechanismus: Referenz samt Commit-Stand dokumentieren.)
-6. Frontend Wiki mit projektspezifischer Architektur/Token-Pipeline befüllen, sobald eine Codebasis existiert.
-7. Index-Dateien (`index.md`) pro Wiki aktuell halten — Standard-`index.md` nach OKF §6, keine projektspezifische Umbenennung mehr (siehe Hinweis unten).
+2. **Projekt unter Versionskontrolle stellen** (`git init`, erster Commit). Ohne Repo scheitert Schritt 6 — `git submodule add` bricht mit „not a git repository" ab.
+3. **Briefing-Material in `quellen/briefs/` ablegen und sichten.** `briefs/` ist der einzige Abwurfort, markenunabhängig. Erst aus der Sichtung ergibt sich, welche Marken das Projekt überhaupt führt.
+4. **Markenordner anlegen:** `_marke-beispiel/` in Quellen, Concept Wiki und Design Wiki pro tatsächlicher Marke umbenennen/duplizieren. Dabei **auch die Verweise nachziehen**: die `index.md` der drei Wikis zeigen sonst weiterhin auf `_marke-beispiel/` und laufen ins Leere. Ebenso die Platzhaltertitel in den Marken-Dateien (`index.md`, `log.md`, `manual-work-pick.md`).
+5. **Synthesen und Wiki-Seiten befüllen:** pro Quelle und Ziel-Wiki `quellen/<marke>/syntheses/<quelle>--concept.md` bzw. `--design.md` anlegen, daraus `brand-voice.md`, `market-position.md`, `differentiators.md` und `design-rules.md` (konkrete Werte!) befüllen. Lücken ausdrücklich als offen markieren, nicht mit Annahmen schließen.
+6. **BaseFramework einbinden:** zuerst den mitkopierten Platzhalterordner `base-framework/` löschen (`git submodule add` bricht sonst mit „already exists and is not a valid git repo" ab), dann aus dem Projektwurzelverzeichnis `git submodule add <url-des-base-framework-repos> base-framework` — Sibling zu `concept-wiki/`, `design-wiki/`, `frontend-wiki/`, `quellen/`. Das Submodule fixiert einen **bestimmten Commit**: Das Projekt bleibt auf dem eingebundenen Stand, bis jemand ihn bewusst mit `git submodule update --remote base-framework` nachzieht und den neuen Zeiger committet. Ältere Projekte ziehen also nicht automatisch mit — weder Erweiterungen noch Korrekturen. (Ohne Submodule-Mechanismus: Referenz samt Commit-Stand dokumentieren.)
+7. **UseCases im Concept Wiki erarbeiten** — mit dem Auftraggeber/Projektteam, nicht autonom vom Agenten. Aus Briefings und Lastenheften sind UseCases in der Regel *nicht* ableitbar: Solche Dokumente beschreiben Anforderungen und Module, keine Nutzungsszenarien.
+8. **`README.md` der Vorlage ersetzen.** Die mitkopierte Datei beschreibt das Template, nicht das Projekt. Durch eine Projekt-README ersetzen oder löschen.
+9. Frontend Wiki mit projektspezifischer Architektur/Token-Pipeline befüllen, sobald eine Codebasis existiert.
+10. Index-Dateien (`index.md`) pro Wiki aktuell halten — Standard-`index.md` nach OKF §6, keine projektspezifische Umbenennung mehr (siehe Hinweis unten).
 
 ## 9. Abweichung von früheren Konventionen
 

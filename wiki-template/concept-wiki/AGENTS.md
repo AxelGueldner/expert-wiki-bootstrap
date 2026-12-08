@@ -30,7 +30,7 @@ concept-wiki/
         └── <usecase>.md    ← überschreibt gleichnamigen projektweiten UseCase
 ```
 
-Ein Ordner pro Marke (siehe `_marke-beispiel/` als Platzhalter — beim Bootstrap pro tatsächlicher Marke duplizieren/umbenennen).
+Ein Ordner pro Marke. In der unbefüllten Vorlage liegt dafür `_marke-beispiel/`; beim Bootstrap wird er pro tatsächlicher Marke umbenannt/dupliziert und dieser Hinweis entfernt.
 
 ## Markenübergreifende UseCases
 
