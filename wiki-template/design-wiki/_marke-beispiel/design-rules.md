@@ -7,15 +7,23 @@ tags: [platzhalter]
 
 > Dies ist ein Platzhalter-Dokument. Werte direkt aus dem Briefing-Material (CD-Manual) übernehmen — keine Interpretation, keine blumigen Umschreibungen.
 >
-> **Herkunft je Wert ausweisen.** Ein belegter Wert ist bindend und nur mit dem Auftraggeber änderbar; ein abgeleiteter ist ein Vorschlag der Art Direction und darf revidiert werden. Ohne diese Unterscheidung ist später nicht mehr erkennbar, was verhandelbar ist. Markenhandbücher sind selten vollständig und CD-Manuals meist auf Print ausgelegt — abgeleitete Werte sind der Normalfall, nicht die Ausnahme.
+> **Herkunft je Wert ausweisen.** Markenhandbücher sind selten vollständig, CD-Manuals meist auf Print ausgelegt — Werte, die nicht aus einer Quelle stammen, sind der Normalfall, nicht die Ausnahme. Ohne Herkunftsangabe ist später nicht mehr erkennbar, was verhandelbar ist.
+>
+> | Herkunft | Bedeutung | Änderbar durch | Wenn sich die Grundlage ändert |
+> |---|---|---|---|
+> | **Quelle** | belegt in einem Briefing-Dokument | nur mit dem Auftraggeber | neue Quellenlage, neu lesen |
+> | **abgeleitet** | regelbasiert aus Belegtem hergeleitet | Neuableitung | automatisch nachziehbar, die Regel steht dabei |
+> | **gesetzt** | menschliche Entscheidung, meist dialogisch eingebracht | die Person, die gesetzt hat | nichts — bleibt gültig, bis sie bewusst revidiert wird |
+>
+> **Gesetzte Werte brauchen Zuschreibung: wer und wann.** Ohne sie ist „durch den Designer bestimmt" für einen späteren Leser so wenig überprüfbar wie eine Erfindung — und genau das soll die Spalte verhindern. Also `gesetzt, dialogisch, <Name>, <Datum>`, nicht nur `gesetzt`.
 
 ## Farben
 
 | Name | Hex | RGB | CMYK | Herkunft | Verwendung |
 |---|---|---|---|---|---|
-| *(offen)* | | | | Quelle / abgeleitet | |
+| *(offen)* | | | | Quelle / abgeleitet / gesetzt | |
 
-*(Bei abgeleiteten Werten zusätzlich die Ableitungsregel nennen — z.B. „aufgehellt bis 3:1 gegen die Trägerfläche". Zum Vorgehen siehe das Skill `farbsystem-ableiten`.)*
+*(Bei abgeleiteten Werten die Ableitungsregel nennen — z.B. „aufgehellt bis 3:1 gegen die Trägerfläche". Bei gesetzten Werten Name und Datum. Zum Vorgehen siehe das Skill `farbsystem-ableiten`.)*
 
 ## Logo
 
@@ -24,6 +32,8 @@ tags: [platzhalter]
 ## Typografie
 
 *(offen — Schriftfamilien, Schnitte, Größenraster. Falls das Projekt markenindividuelle Überschriften und geteilten Fließtext vorsieht, hier unterscheiden.)*
+
+> Ist in keiner Quelle eine Schrift benannt — kommt vor —, wird sie **nicht gewählt und nicht geraten**, sondern erfragt und als `gesetzt` mit Zuschreibung eingetragen. Ein Hinweis kann aus den eingebetteten Schriften eines Quell-PDFs kommen (`pdffonts`); das ist ein **Lead, kein Beleg**: Die Schriften eines Dokuments sind die des Dokuments, nicht zwingend die der Marke.
 
 ## Layout Constraints
 
